@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── Primary SEO ─────────────────────────────── -->
+  <title>HH. — Flutter Developer Portfolio</title>
+  <meta name="description"
+    content="Flutter & Mobile Developer specializing in beautiful, high-performance apps. Available for freelance projects and full-time opportunities.">
+  <meta name="keywords"
+    content="Flutter Developer, Mobile Developer, Dart, Firebase, Portfolio, Freelance, App Development">
+  <meta name="author" content="HH.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0A0A0F">
+  <meta name="language" content="English">
+
+  <!-- ── Open Graph (Facebook/LinkedIn) ──────────── -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hamzahussaindev.dev">
+  <meta property="og:title" content="HH. — Flutter Developer">
+  <meta property="og:description"
+    content="Flutter & Mobile Developer building beautiful, high-performance digital experiences.">
+  <meta property="og:image" content="https://hamzahussaindev.dev/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="HH. Portfolio">
+
+  <!-- ── Twitter Card ─────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@yourtwitterhandle">
+  <meta name="twitter:creator" content="@yourtwitterhandle">
+  <meta name="twitter:title" content="HH. — Flutter Developer">
+  <meta name="twitter:description"
+    content="Flutter & Mobile Developer building beautiful, high-performance digital experiences.">
+  <meta name="twitter:image" content="https://hamzahussaindev.dev/assets/images/og-image.png">
+
+  <!-- ── Canonical ────────────────────────────────── -->
+  <link rel="canonical" href="https://hamzahussaindev.dev">
+
+  <!-- ── Favicon ──────────────────────────────────── -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- ── Manifest ─────────────────────────────────── -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- ── Fonts Preload ────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- ── Structured Data (JSON-LD) ────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "HH.",
+    "url": "https://hamzahussaindev.dev",
+    "jobTitle": "Flutter Developer",
+    "description": "Flutter & Mobile Developer specializing in beautiful, high-performance apps",
+    "sameAs": [
+      "https://github.com/yourusername",
+      "https://linkedin.com/in/yourusername",
+      "https://twitter.com/yourusername"
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0A0A0F;
+      overflow: hidden;
+    }
+
+    /* Loading Screen */
+    #loading-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #0A0A0F;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 99999;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    #loading-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader-logo {
+      font-size: 28px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #6C63FF, #00D9C0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 32px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      letter-spacing: -1px;
+    }
+
+    .loader-ring {
+      width: 48px;
+      height: 48px;
+      border: 3px solid rgba(108, 99, 255, 0.2);
+      border-top: 3px solid #6C63FF;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    .loader-text {
+      margin-top: 16px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.3);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      letter-spacing: 1px;
+    }
+
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">HH.</div>
+    <div class="loader-ring"></div>
+    <div class="loader-text">Loading portfolio...</div>
+  </div>
+
+  <script>
+    // Hide loading screen when Flutter renders first frame
+    window.addEventListener('flutter-first-frame', function () {
+      const loader = document.getElementById('loading-screen');
+      if (loader) {
+        loader.classList.add('hidden');
+        setTimeout(() => {
+          if (loader.parentNode) {
+            loader.parentNode.removeChild(loader);
+          }
+        }, 700);
+      }
+    });
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+
+</html>
