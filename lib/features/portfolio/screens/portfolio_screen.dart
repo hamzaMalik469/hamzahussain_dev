@@ -239,27 +239,27 @@ class _NavbarDelegate extends SliverPersistentHeaderDelegate {
                 ? AppColors.textPrimaryDark
                 : AppColors.textPrimaryLight,
           ),
-          actions: [
-            // Theme toggle for mobile
-            BlocBuilder<ThemeCubit, ThemeMode>(
-              builder: (context, mode) {
-                return IconButton(
-                  icon: Icon(
-                    mode == ThemeMode.dark
-                        ? Icons.light_mode_outlined
-                        : Icons.dark_mode_outlined,
-                    color: isDark
-                        ? AppColors.textPrimaryDark
-                        : AppColors.textPrimaryLight,
-                  ),
-                  onPressed: () => context.read<ThemeCubit>().toggleTheme(),
-                  tooltip: mode == ThemeMode.dark
-                      ? 'Switch to Light Mode'
-                      : 'Switch to Dark Mode',
-                );
-              },
-            ),
-          ],
+          // actions: [
+          //   // Theme toggle for mobile
+          //   BlocBuilder<ThemeCubit, ThemeMode>(
+          //     builder: (context, mode) {
+          //       return IconButton(
+          //         icon: Icon(
+          //           mode == ThemeMode.dark
+          //               ? Icons.light_mode_outlined
+          //               : Icons.dark_mode_outlined,
+          //           color: isDark
+          //               ? AppColors.textPrimaryDark
+          //               : AppColors.textPrimaryLight,
+          //         ),
+          //         onPressed: () => context.read<ThemeCubit>().toggleTheme(),
+          //         tooltip: mode == ThemeMode.dark
+          //             ? 'Switch to Light Mode'
+          //             : 'Switch to Dark Mode',
+          //       );
+          //     },
+          //   ),
+          // ],
         ),
       );
     }
