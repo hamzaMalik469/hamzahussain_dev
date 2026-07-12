@@ -260,7 +260,7 @@ class _HeroTextContent extends StatelessWidget {
               GradientButton(
                 text: 'Download Resume',
                 icon: Icons.download_rounded,
-                onPressed: () => sl<ContactService>().openUrl(hero.resumeUrl),
+                onPressed: () => sl<ContactService>().downloadFile(hero.resumeUrl),
               ),
               GradientButton(
                 text: 'Contact Me',

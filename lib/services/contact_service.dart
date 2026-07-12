@@ -2,6 +2,8 @@
 
 import 'package:url_launcher/url_launcher.dart';
 
+import 'download_helper.dart';
+
 class ContactService {
   /// Launch email client
   Future<void> sendEmail({
@@ -42,6 +44,14 @@ class ContactService {
   /// Launch GitHub
   Future<void> openGitHub(String profileUrl) async {
     await openUrl(profileUrl);
+  }
+
+  Future<void> downloadFile(String url) async {
+    try {
+      await triggerDownload(url);
+    } catch (e) {
+      throw Exception('Could not download $url: $e');
+    }
   }
 
   Future<void> _launch(Uri uri) async {

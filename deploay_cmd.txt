@@ -1,0 +1,5 @@
+// First build
+flutter build web
+
+// Then hosting
+firebase deploy --only hosting --project hamzahussaindev-b594e
